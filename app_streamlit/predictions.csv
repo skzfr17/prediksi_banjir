@@ -1,0 +1,3 @@
+date,Tn,Tx,Tavg,RH_avg,RR,ss,ff_x,ddd_x,ff_avg,RR_lag1,RR_lag2,RR_lag3,ddd_x_sin,ddd_x_cos,RR_rolling3,prediction,flood_label
+2025-11-25,25,32,28.5,85,10,200,3.5,NE,3.2,0.0,0.0,0.0,0.7071067811865476,0.7071067811865476,10.0,1,Banjir
+2025-11-26,26,33,29.0,80,5,180,2.8,N,3.0,10.0,0.0,0.0,0.0,1.0,7.5,1,Banjir
